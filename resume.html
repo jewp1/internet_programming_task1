@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Резюме — Евсюков Сергей Павлович</title>
+</head>
+<body>
+<header>
+    <h1>Евсюков Сергей Павлович</h1>
+    <div class="personal">
+        <p hidden><strong>Телефон:</strong> <a href="tel:+77777777777">+7 (777) 777 77-77</a></p>
+        <p><strong>Email:</strong> <a href="mailto:evsyukov@gmail.com">evsyukov@gmail.com</a></p>
+        <img src="photo.jpg" alt="Фото — Евсюков Сергей Павлович" width="120" height="120" />
+    </div>
+    <hr>
+</header>
+
+<section id="info-table">
+    <h2>Основная информация</h2>
+    <table>
+        <colgroup>
+            <col style="width:30%" />
+            <col style="width:20%" />
+            <col style="width:50%" />
+        </colgroup>
+        <thead>
+        <tr>
+            <th>Организация</th>
+            <th>Период</th>
+            <th>Описание</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Российский экономический университет им. Г.В. Плеханова</td>
+            <td>2023 — 2027</td>
+            <td>Высшая школа кибертехнологий, математики и статистики.<br>
+                Направление: Математическое обеспечение и администрирование информационных систем.</td>
+        </tr>
+        <tr>
+            <td>АО «Вазсистем»</td>
+            <td>01.09.2025 — н.в.</td>
+            <td>Должность: техник-программист</td>
+        </tr>
+        </tbody>
+    </table>
+</section>
+
+<article>
+    <section id="projects">
+        <h2>Проекты</h2>
+
+        <article>
+            <h3>Учебный проект: стенд для анализа уязвимостей</h3>
+            <dl>
+                <dt>Краткое описание</dt>
+                <dd>Развернут стенд с типовым веб-приложением для анализа и устранения уязвимостей.</dd>
+
+                <dt>Инструменты и задачи</dt>
+                <dd>
+                    <ul>
+                        <li>Использовался Burp Suite для ручного и полуавтоматического тестирования.</li>
+                        <li>Выявление и воспроизведение уязвимостей из категории <strong>OWASP Top 10</strong>.</li>
+                        <li>Реализация пайплайна <strong>CI/CD</strong> на Jenkins для автоматизации сборки и тестирования.</li>
+                        <li>Защита аутентификации: защита от brute-force, политика паролей, использование <strong>bcrypt</strong> для хеширования паролей, проверка безопасности сессий.</li>
+                        <li>Система логирования событий безопасности с возможностью последующего анализа.</li>
+                    </ul>
+                </dd>
+            </dl>
+        </article>
+
+        <article>
+            <h3>Сервис управления задачами (REST API)</h3>
+            <dl>
+                <dt>Краткое описание</dt>
+                <dd>REST API-сервис на языке Go с использованием фреймворка <strong>Fiber</strong> и базы данных <strong>PostgreSQL</strong>. Сервис поддерживает регистрацию пользователей, создание/редактирование/удаление задач и получение списка задач по имени пользователя.</dd>
+
+                <dt>Технологии</dt>
+                <dd>
+                    <ul>
+                        <li>Golang, Fiber</li>
+                        <li>PostgreSQL (pgx)</li>
+                        <li>Тестирование: testify, gomock</li>
+                        <li>Безопасность: bcrypt для хеширования паролей, prepared statements (подготовленные выражения)</li>
+                    </ul>
+                </dd>
+
+                <dt>Безопасность и хорошие практики</dt>
+                <dd>
+                    <ul>
+                        <li>Все SQL-запросы через подготовленные выражения — защита от SQL-инъекций.</li>
+                        <li>Хеширование паролей перед сохранением в БД (<strong>bcrypt</strong>).</li>
+                        <li>В логах исключается вывод чувствительных данных.</li>
+                        <li>Входящие данные валидируются до обработки.</li>
+                    </ul>
+                </dd>
+            </dl>
+        </article>
+
+        <p><em>Резюме обновлено 22 июля 2025 в 14:22</em></p>
+    </section>
+
+    <section id="skills">
+        <h2>Техстек и навыки</h2>
+        <ul>
+            <li>Golang (Fiber)</li>
+            <li>PostgreSQL (pgx)</li>
+            <li>Тестирование: testify, gomock</li>
+            <li>Burp Suite (security testing)</li>
+            <li>CI/CD: Jenkins</li>
+            <li>Безопасность: bcrypt, подготовленные выражения, логирование событий безопасности, валидация входных данных</li>
+        </ul>
+    </section>
+
+    <section id="links">
+        <h2>Ссылки / репозитории</h2>
+        <ol>
+            <li><em>https://github.com/jewp1</em></li>
+        </ol>
+    </section>
+</article>
+
+<footer>
+    <hr>
+    <p>Контактный e-mail: <a href="mailto:evsyukov@gmail.com">evsyukov@gmail.com</a></p>
+</footer>
+</body>
+</html>
